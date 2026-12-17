@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز الحلة للعناية بالقطط</title>
+    <link rel="stylesheet" href="styl.css"/>
+</head>
+<body>
+
+    <header>
+        <h1>🐾 مركز الحلة للعناية بالقطط</h1>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#about">من نحن</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. قسم الرئيسية (Home) -->
+        <section id="home" class="hero">
+            <h2>رعاية متكاملة لقطتك الأليفة</h2>
+            <p>نقدم أفضل خدمات الفحص الطبي والتنظيف والاستضافة للقطط في مدينة الحلة.</p>
+            <div class="services">
+                <div class="card"><h3>🩺 فحص طبي</h3><p>فحص شامل وتطعيمات دورية.</p></div>
+                <div class="card"><h3>✂️ تنظيف</h3><p>استحمام وقص أظافر للقطط.</p></div>
+                <div class="card"><h3>🏠 استضافة</h3><p>غرف آمنة ومكيفة أثناء سفرك.</p></div>
+            </div>
+        </section>
+
+        <!-- 2. قسم من نحن (About) -->
+        <section id="about" class="box">
+            <h2>من نحن وخدماتنا</h2>
+            <p>مركز متخصص برعاية وعلاج القطط في الحلة بإشراف كادر بيطري مختص.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-T1LtCsBAJIsHzGWMrYUEe6Vnzo-YHFbEtD_jyMteug&s=10" alt="قطة داخل مركز العنايه بالقطط"/>
+
+            <table>
+                <tr><th>الخدمة</th><th>السعر</th></tr>
+                <tr><td>فحص عام</td><td>15,000 د.ع</td></tr>
+                <tr><td>استحمام وتنظيف</td><td>20,000 د.ع</td></tr>
+                <tr><td>تطعيم رباعي</td><td>25,000 د.ع</td></tr>
+            </table>
+        </section>
+
+        <!-- 3. قسم تواصل معنا (Contact) -->
+        <section id="contact" class="box">
+            <h2>تواصل معنا</h2>
+            <p>📍 العنوان: الحلة - شارع 40 | 📞 الهاتف: 07801234567</p>
+
+            <form id="contactForm">
+                <label for="name">الاسم:</label>
+                <input type="text" id="name">
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email">
+
+                <label for="subject">الموضوع:</label>
+                <input type="text" id="subject">
+
+                <label for="message">الرسالة:</label>
+                <textarea id="message" rows="3"></textarea>
+
+                <button type="submit" class="btn">إرسال</button>
+                <p id="msg"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>مركز الحلة للعناية بالقطط - بابل &copy; 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
