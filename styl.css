@@ -1,30 +1,199 @@
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
-body { background: #fffaf5; color: #222; }
+* {
+    box-sizing: border-box;
+}
 
-header { background: #d97706; color: #fff; padding: 15px; display: flex; justify-content: space-between; align-items: center; }
-nav a { color: #fff; text-decoration: none; margin-right: 15px; font-weight: bold; }
+html {
+    font-size: 16px;
+}
 
-main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
-section { margin-bottom: 25px; }
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Tahoma, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #f7f5f2;
+    color: #1f2933;
+}
 
-.hero { background: #fef3c7; text-align: center; padding: 30px 15px; border-radius: 8px; }
-.services { display: flex; gap: 15px; margin-top: 20px; }
-.card { flex: 1; background: #fff; padding: 15px; border: 1px solid #fcd34d; border-radius: 8px; }
+header {
+    background-color: #2b3a4a;
+    color: #ffffff;
+    padding: 1rem 5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
 
-.box { background: #fff; padding: 20px; border: 1px solid #fcd34d; border-radius: 8px; }
-img { max-width: 300px; width: 100%; display: block; margin: 15px 0; border-radius: 8px; }
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
 
-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
-th, td { border: 1px solid #fcd34d; padding: 10px; text-align: right; }
-th { background: #f59e0b; color: #fff; }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
 
-label { display: block; margin-top: 10px; font-weight: bold; }
-input, textarea { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
-.btn { background: #d97706; color: #fff; padding: 10px 20px; border: none; border-radius: 5px; margin-top: 10px; cursor: pointer; }
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 0.35rem;
+}
 
-footer { background: #78350f; color: #fff; text-align: center; padding: 15px; }
+nav a:hover {
+    background-color: #3f5368;
+}
 
-@media (max-width: 768px) {
-    header, .services { flex-direction: column; text-align: center; }
-    nav { margin-top: 10px; }
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hero,
+.box {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 0.6rem;
+    border: 1px solid #d9e2ec;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+    color: #2b3a4a;
+}
+
+h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #1f2933;
+}
+
+p {
+    font-size: 1rem;
+    margin-top: 0;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card {
+    flex: 1 1 14rem;
+    background-color: #f0f4f8;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #cbd2d9;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+th,
+td {
+    border: 1px solid #cbd2d9;
+    padding: 0.65rem;
+    text-align: right;
+}
+
+th {
+    background-color: #2b3a4a;
+    color: #ffffff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-top: 1rem;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.65rem;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 1px solid #9fb3c8;
+    border-radius: 0.4rem;
+}
+
+.btn {
+    width: fit-content;
+    padding: 0.65rem 1.4rem;
+    font-size: 1rem;
+    background-color: #2b3a4a;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #1f2933;
+}
+
+#msg {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+footer {
+    background-color: #2b3a4a;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem 5%;
+    font-size: 0.95rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .hero,
+    .box {
+        padding: 1rem;
+    }
 }
